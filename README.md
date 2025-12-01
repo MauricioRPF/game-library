@@ -9,16 +9,6 @@ Aplicação web para gerenciamento de uma **biblioteca de jogos** com:
 
 ---
 
-## Integrantes do grupo
-
-> Substitua pelos nomes reais do grupo.
-
-- Nome Completo 1  
-- Nome Completo 2  
-- Nome Completo 3  
-
----
-
 ## Tecnologias utilizadas
 
 ### Frontend
@@ -39,7 +29,6 @@ Aplicação web para gerenciamento de uma **biblioteca de jogos** com:
 - [dotenv](https://github.com/motdotla/dotenv) – variáveis de ambiente
 - Banco de dados relacional: **PostgreSQL**
 
-> Observação: o backend usa PostgreSQL local. A migração para MySQL ou Supabase (PostgreSQL gerenciado) é direta, bastando ajustar a conexão e o script de criação da tabela.
 
 ---
 
