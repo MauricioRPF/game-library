@@ -27,8 +27,8 @@ Aplicação web para gerenciamento de uma **biblioteca de jogos** com:
 - [Express.js](https://expressjs.com/)
 - [pg](https://node-postgres.com/) – driver para PostgreSQL
 - [dotenv](https://github.com/motdotla/dotenv) – variáveis de ambiente
+- [swagger-ui-express](https://github.com/scottie1984/swagger-ui-express) – documentação interativa da API
 - Banco de dados relacional: **PostgreSQL**
-
 
 ---
 
@@ -60,3 +60,21 @@ Tabela `games`:
 - `updated_at` – data/hora de atualização
 
 ---
+
+## Documentação da API com Swagger
+
+A API do backend foi documentada utilizando **Swagger (OpenAPI 3)** e exposta através do pacote `swagger-ui-express`.
+
+- Arquivo de especificação: `src/docs/swagger.js`
+- Rotas documentadas:
+  - `GET /api/health` – verificação de status do backend
+  - `GET /api/games` – lista todos os jogos
+  - `POST /api/games` – cria um novo jogo
+  - `GET /api/games/{id}` – busca jogo por ID
+  - `PUT /api/games/{id}` – atualiza jogo existente
+  - `DELETE /api/games/{id}` – exclui jogo por ID
+
+A documentação interativa pode ser acessada em:
+
+```text
+http://localhost:3000/api-docs
